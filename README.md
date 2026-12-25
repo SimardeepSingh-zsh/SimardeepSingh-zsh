@@ -1,3 +1,28 @@
+# Hi, I'm Simardeep Singh 👋
+
+**DevSecOps + AI engineer in Calgary, Canada.** I build secure CI/CD pipelines, infrastructure as code and AI-assisted security automation on AWS and Azure.
+
+- 🔐 **DevSecOps:** SAST and secrets scanning in CI, policy-as-code, container and Kubernetes hardening
+- ☁️ **Cloud & IaC:** AWS, Azure, Terraform, Kubernetes, Docker, Jenkins
+- 🤖 **Security automation:** MCP servers, n8n workflows, Snyk, Python
+- 💼 Open to DevSecOps, cloud security, DevOps and security analyst roles · [LinkedIn](https://www.linkedin.com/in/simardeep-singh-9b24b3217)
+
+## 🚀 Featured projects
+
+| Project | What it is |
+| --- | --- |
+| [AutoSec-MCP](https://github.com/SimardeepSingh-zsh/AutoSec-MCP) | Snyk scans feed n8n workflows and MCP servers that triage vulnerabilities and open fix PRs, with a policy engine for safe auto-remediation |
+| [ShiftLeft-IAC-DevSecOps](https://github.com/SimardeepSingh-zsh/ShiftLeft-IAC-DevSecOps) | Shift-left reference pipeline: SAST, secrets scanning, Terraform and Kubernetes misconfiguration checks, policy-as-code |
+| [SecureAI-Ops](https://github.com/SimardeepSingh-zsh/SecureAI-Ops) | Security toolkit for AI workloads on Azure: compliance checks (GDPR/HIPAA), incident response, container scanning |
+| [NetSec-Automation](https://github.com/SimardeepSingh-zsh/NetSec-Automation) | Network security automation: device configuration, traffic analysis, monitoring and Ansible playbooks |
+| [Cloud-Projects](https://github.com/SimardeepSingh-zsh/Cloud-Projects) | Hands-on AWS projects: monitoring, disaster recovery, Kubernetes, microservices and security group automation |
+| [SAMURAI-CLOUD](https://github.com/SimardeepSingh-zsh/SAMURAI-CLOUD) | Open-source community site for Hacktoberfest contributors, containerized and deployable with Kustomize |
+
+## 📜 Certifications
+
+- HashiCorp Certified: Terraform Associate (003)
+- Professional certificates: DevOps (PagerDuty), Network Automation (Arista), Penetration Testing (Cybrary), Ubuntu Linux (Canonical), Docker Foundations, Azure AI Essentials
+
 # 💻 Tech Stack: 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
 
@@ -15,6 +40,7 @@
 
 ## 🌐 Connect with Me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simardeep-singh-9b24b3217)
 [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=white)](https://bsky.app/profile/simardeepsingh.bsky.social)
 [![GitLab](https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=white)](https://gitlab.com/1003simar)
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/simardeepsingh)
@@ -31,6 +57,3 @@
 [![Spotify](https://img.shields.io/badge/Spotify-1DB954?logo=spotify&logoColor=white)](https://open.spotify.com/user/31tyht3ojbtv574hhqwpoywwesui?si=OcFQbRGTQQGv-HcEQD0Ezw)
 [![Patreon](https://img.shields.io/badge/Patreon-F96854?logo=patreon&logoColor=white)](https://www.patreon.com/c/simar10)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/simar10)
-
-
-
