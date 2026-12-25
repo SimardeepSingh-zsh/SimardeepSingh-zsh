@@ -1,4 +1,4 @@
-# Hi, I'm Simardeep Singh 👋
+# Hi, I'm Simar 👋
 
 **DevSecOps + AI engineer in Calgary, Canada.** I build secure CI/CD pipelines, infrastructure as code and AI-assisted security automation on AWS and Azure.
 
