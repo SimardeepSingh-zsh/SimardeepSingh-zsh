@@ -1,0 +1,67 @@
+# Builds the GitHub Trophies, GitHub Stats and Top Languages images for the
+# profile README and saves them in profile/. The public servers that used to
+# draw these images (github-readme-stats.vercel.app and
+# github-profile-trophy.vercel.app) have been paused by their owners, so the
+# images are now generated here with each project's own GitHub Action.
+
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "41 10 * * *" # every day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-cards.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - name: GitHub Stats card
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=SimardeepSingh-zsh&theme=chartreuse-dark&hide_border=false&include_all_commits=false&count_private=true
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Top Languages card
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=SimardeepSingh-zsh&theme=chartreuse-dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: GitHub Trophies
+        continue-on-error: true
+        uses: ryo-ma/github-profile-trophy@43736b50a82fca73c8df1c81abb40aa03519975c # main, 2026-10-27
+        with:
+          username: SimardeepSingh-zsh
+          output_path: profile/trophy.svg
+          theme: matrix
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Save the updated images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Update profile cards"
+          git push
