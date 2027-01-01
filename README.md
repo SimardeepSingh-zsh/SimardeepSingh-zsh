@@ -1,15 +1,7 @@
 # 💻 Tech Stack: 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
 
-## 🏆 GitHub Trophies
-![](./profile/trophy.svg)
-
 [![An image of @simardeepsinghzsh's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/simardeepsinghzsh)](https://holopin.io/@simardeepsinghzsh)
-
-# 📊 GitHub Stats:
-![](./profile/stats.svg)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=SimardeepSingh-zsh&theme=chartreuse-dark&hide_border=false)<br/>
-![](./profile/top-langs.svg)
 
 <img align="center" alt="Devilman_Crybaby" src="https://github.com/SimardeepSingh-zsh/Devilman-Crybaby/blob/main/cyberpunk-ghost-in-the-shell.gif"/>
 
